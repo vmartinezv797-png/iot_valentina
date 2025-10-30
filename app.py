@@ -23,7 +23,6 @@ def _safe_int(value: Optional[str], fallback: int) -> int:
     except (TypeError, ValueError):
         return fallback
 
-
 REFRESH_SECONDS = _safe_int(os.getenv("STATUS_REFRESH_SECONDS"), 5)
 HOST = os.getenv("FLASK_HOST", "0.0.0.0")
 PORT = _safe_int(os.getenv("FLASK_PORT"), 5000)
